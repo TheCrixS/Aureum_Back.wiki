@@ -3,7 +3,7 @@
 ***
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
-|Lady Carolina Duque Delgado|Cristopher Soto Viloria|||
+|Cristopher Soto Viloria|Cristopher Soto Viloria|||
 
 
 Requerimientos Funcionales (RF)
