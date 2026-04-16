@@ -8,13 +8,13 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU06]] | Validación de Conflictos y Doble Reserva | M | Alta | Cristopher Soto Viloria |
 | [[HU07]] | Dashboard Operativo (Vista Barbería) | L | Media | Cristopher Soto Viloria |
 | [[HU08]] | Gestión de Estados de Cita (Workflow) | S | Media | Cristopher Soto Viloria |
-| [[HU09]] | Módulo de Notificaciones (Push/Email) | M | Media | Lady Carolina Duque Delgado |
-| [[HU10]] | Punto de Venta (POS) y Cierre de Caja | L | Media | Lady Carolina Duque Delgado |
-| [[HU11]] | Cálculo Automatizado de Comisiones | M | Baja | Lady Carolina Duque Delgado |
-| [[HU12]] | Perfil de Cliente e Historial (CRM) | S | Baja | Lady Carolina Duque Delgado |
-| [[HU13]] | Inventario de Insumos y Productos | M | Baja | Lady Carolina Duque Delgado |
-| [[HU14]] | Tablero de KPIs y Analítica de Negocio | L | Baja | Lady Carolina Duque Delgado |
-| [[HU15]] | Sistema de Calificación y Feedback | S | Baja |  |
+| [[HU09]] | Módulo de Notificaciones (Push/Email) | M | Media | Cristopher Soto Viloria |
+| [[HU10]] | Punto de Venta (POS) y Cierre de Caja | L | Media | Cristopher Soto Viloria |
+| [[HU11]] | Cálculo Automatizado de Comisiones | M | Baja | Cristopher Soto Viloria |
+| [[HU12]] | Perfil de Cliente e Historial (CRM) | S | Baja | Cristopher Soto Viloria |
+| [[HU13]] | Inventario de Insumos y Productos | M | Baja | Cristopher Soto Viloria |
+| [[HU14]] | Tablero de KPIs y Analítica de Negocio | L | Baja | Cristopher Soto Viloria |
+| [[HU15]] | Sistema de Calificación y Feedback | S | Baja | Cristopher Soto Viloria |
 
 PU= Talla de camisetas
 Las historias de usuario fueron estimadas utilizando un esquema de tallas (S, M, L), que permite estimar de manera relativa el esfuerzo requerido para su desarrollo.
