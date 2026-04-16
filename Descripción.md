@@ -1,0 +1,9 @@
+## Producto: Aureum – Ecosistema Digital de Gestión y Reservas para Barberías
+
+Aureum es una aplicación multiplataforma diseñada para automatizar el ciclo completo de atención al cliente, desde el agendamiento de citas hasta la gestión operativa y comercial de la barbería.
+
+El sistema permitirá a los clientes registrar solicitudes de reserva en tiempo real, validando automáticamente la disponibilidad de los barberos y los tiempos requeridos para cada servicio. Cada reserva será clasificada según la categoría del tratamiento (corte, afeitado, tratamientos capilares o combos premium), determinando los recursos necesarios para su ejecución. Posteriormente, la cita seguirá un flujo estructurado que contempla la confirmación mediante notificaciones, el registro de llegada del cliente y la validación de servicios adicionales antes de proceder al cierre de la orden.
+
+Durante el proceso, el sistema gestionará diferentes estados (disponible, agendada, en atención, finalizada y cancelada), garantizando trazabilidad en cada etapa del servicio. Asimismo, permitirá la gestión de usuarios con distintos roles, tales como Administrador (control total y finanzas), Barbero (gestión de agenda personal y comisiones) y Cliente (gestión de perfil y programa de fidelización).
+
+Adicionalmente, el sistema incorporará un módulo de indicadores de gestión que permitirá visualizar la tasa de ocupación por barbero, los servicios de mayor demanda y los motivos de cancelación de citas. Esta funcionalidad permitirá identificar fallas en la programación, optimizar los tiempos de atención y fortalecer la toma de decisiones basada en datos para la mejora continua de la experiencia del cliente.
