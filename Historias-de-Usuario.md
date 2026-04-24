@@ -1,7 +1,7 @@
 Código| Nombre |  PU | Prioridad|Responsable | 
 |-------------------------|--------|-------|-|----|
 | [[HU01]] | Autenticación Híbrida (Google + Local) | L | Crítica | Cristopher Soto Viloria |
-| [[HU02]] | Gestión de Roles y Permisos (RBAC) | M | Crítica | Cristopher Soto Viloria |
+| [[HU02]] | Listar Barberos Disponibles | M | Crítica | Cristopher Soto Viloria |
 | [[HU03]] | Catálogo de Servicios y Tiempos de Bloqueo | M | Alta | Cristopher Soto Viloria |
 | [[HU04]] | Configuración de Jornadas y Disponibilidad | L | Alta | Cristopher Soto Viloria |
 | [[HU05]] | Motor de Reservas (Vista Cliente) | L | Alta | Cristopher Soto Viloria |
