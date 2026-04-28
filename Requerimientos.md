@@ -1,9 +1,6 @@
 ### LISTADO DE REQUERIMIENTOS 
 
-***
-|Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
-|-|-|-|-|
-|Cristopher Soto Viloria|Cristopher Soto Viloria|||
+---
 
 Los requerimientos definen de manera precisa y verificable las funciones, comportamientos y restricciones de calidad del aplicativo para una Peluqueria Se clasifican en **funcionales** (qué debe hacer) y **no funcionales** (cómo debe hacerlo).
 
