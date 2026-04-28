@@ -11,7 +11,7 @@ Los requerimientos definen de manera precisa y verificable las funciones, compor
 
 ### LISTADO DE REQUERIMIENTOS 
 
-##Requerimientos Funcionales (RF)
+## Requerimientos Funcionales (RF)
 
 | Nro. | Descripción |
 |-|-|
