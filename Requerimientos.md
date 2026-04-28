@@ -11,7 +11,8 @@ Los requerimientos definen de manera precisa y verificable las funciones, compor
 
 ### LISTADO DE REQUERIMIENTOS 
 
-Requerimientos Funcionales (RF)
+##Requerimientos Funcionales (RF)
+
 | Nro. | Descripción |
 |-|-|
 |RF01| Gestión de Perfiles y Roles: El sistema debe permitir administrar usuarios con permisos específicos: Administrador (control total), Barbero (agenda y comisiones) y Cliente (reservas).|
@@ -27,7 +28,8 @@ Requerimientos Funcionales (RF)
 |RF11| Módulo de Feedback: El sistema debe permitir al cliente calificar al barbero y el servicio recibido una vez la cita cambie al estado "Finalizada". |
 |RF12| Tablero de Indicadores (Dashboard): El sistema debe generar reportes visuales de ingresos diarios/mensuales, servicios más solicitados y productividad por barbero. |
 
-Requerimientos No Funcionales (RNF)
+## Requerimientos No Funcionales (RNF)
+
 | Nro. | Descripción |
 |-|-|
 |RNF01| Arquitectura Responsiva: La interfaz debe estar optimizada para dispositivos móviles (Mobile First), ya que se prevé que el 90% de las reservas provengan de smartphones.|
