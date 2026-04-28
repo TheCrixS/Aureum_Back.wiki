@@ -5,6 +5,7 @@
 |-|-|-|-|
 |Cristopher Soto Viloria|Cristopher Soto Viloria|||
 
+Los requerimientos definen de manera precisa y verificable las funciones, comportamientos y restricciones de calidad del aplicativo web de Muebles Valomi. Se clasifican en **funcionales** (qué debe hacer) y **no funcionales** (cómo debe hacerlo).
 
 Requerimientos Funcionales (RF)
 | Nro. | Descripción |
