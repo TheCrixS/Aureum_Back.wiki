@@ -1,3 +1,6 @@
+### Inicio
+- [Home](Home)
+
 #### GENERALIDADES ####
 * [Descripción](Descripción)
 ***
