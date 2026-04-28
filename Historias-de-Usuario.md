@@ -4,7 +4,7 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU02]] | Listar Barberos Disponibles | M | Crítica | Cristopher Soto Viloria |
 | [[HU03]] | Catálogo de Servicios y Tiempos de Bloqueo | M | Alta | Cristopher Soto Viloria |
 | [[HU04]] | Configuración de Jornadas y Disponibilidad | L | Alta | Cristopher Soto Viloria |
-| [[HU05]] | Motor de Reservas (Vista Cliente) | L | Alta | Cristopher Soto Viloria |
+| [[HU05]] | Registrar Servicio | M | Media |Milton Jovanni Rodriguez Silva  |
 | [[HU06]] | Validación de Conflictos y Doble Reserva | M | Alta | Cristopher Soto Viloria |
 | [[HU07]] | Dashboard Operativo (Vista Barbería) | L | Media | Cristopher Soto Viloria |
 | [[HU08]] | Gestión de Estados de Cita (Workflow) | S | Media | Cristopher Soto Viloria |
