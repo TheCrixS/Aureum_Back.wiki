@@ -9,4 +9,5 @@ El propósito de este proyecto es desarrollar una plataforma integral (web) bajo
 | Integrantes| Correo | Rol |
 |------|-----|----|
 | Cristopher Soto Viloria | csotov@ucentral.edu.co| Desarrollador |
+| Milton Jovanni Rodriguez Silva | mrodriguezs12@ucentral.edu.co| Desarrollador |
 | Giovanny Alexander Briceño Riveros |vinni9@gmail.com | Asesor |
