@@ -1,6 +1,6 @@
 Código| Nombre |  PU | Prioridad|Responsable | 
 |-------------------------|--------|-------|-|----|
-| [[HU01]] | Autenticación Híbrida (Google + Local) | L | Crítica | Cristopher Soto Viloria |
+| [[HU01]] | Registrar Barbero | L | Crítica | Julian Mogollon |
 | [[HU02]] | Listar Barberos Disponibles | M | Crítica | Cristopher Soto Viloria |
 | [[HU03]] | Catálogo de Servicios y Tiempos de Bloqueo | M | Alta | Cristopher Soto Viloria |
 | [[HU04]] | Configuración de Jornadas y Disponibilidad | L | Alta | Cristopher Soto Viloria |
