@@ -11,10 +11,10 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU09]] | Módulo de Notificaciones (Push/Email) | M | Media | Cristopher Soto Viloria |
 | [[HU10]] | Punto de Venta (POS) y Cierre de Caja | L | Media | Cristopher Soto Viloria |
 | [[HU11]] | Cálculo Automatizado de Comisiones | M | Baja | Cristopher Soto Viloria |
-| [[HU12]] | Perfil de Cliente e Historial (CRM) | S | Baja | Cristopher Soto Viloria |
-| [[HU13]] | Inventario de Insumos y Productos | M | Baja | Cristopher Soto Viloria |
-| [[HU14]] | Tablero de KPIs y Analítica de Negocio | L | Baja | Cristopher Soto Viloria |
-| [[HU15]] | Sistema de Calificación y Feedback | S | Baja | Cristopher Soto Viloria |
+| [[HU12]] | Perfil de Cliente e Historial (CRM) | S | Baja |  |
+| [[HU13]] | Inventario de Insumos y Productos | M | Baja |  |
+| [[HU14]] | Tablero de KPIs y Analítica de Negocio | L | Baja |  |
+| [[HU15]] | Sistema de Calificación y Feedback | S | Baja |  |
 
 PU= Talla de camisetas
 Las historias de usuario fueron estimadas utilizando un esquema de tallas (S, M, L), que permite estimar de manera relativa el esfuerzo requerido para su desarrollo.
