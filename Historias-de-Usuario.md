@@ -3,7 +3,7 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU01]] | Registrar Barbero |S | Baja | Julian Mogollon |
 | [[HU02]] | Listar Barberos Disponibles | M | Crítica | Cristopher Soto Viloria |
 | [[HU03]] | Catálogo de Servicios y Tiempos de Bloqueo | M | Alta |  |
-| [[HU04]] | Solicitar Cita | L | Alta |  |
+| [[HU04]] | Solicitar Cita | L | Alta | Milton Jovanni Rodriguez Silva  |
 | [[HU05]] | Registrar Servicio | M | Media |Milton Jovanni Rodriguez Silva  |
 | [[HU06]] | Validación de Conflictos y Doble Reserva | M | Alta |  |
 | [[HU07]] | Dashboard Operativo (Vista Barbería) | L | Media |  |
