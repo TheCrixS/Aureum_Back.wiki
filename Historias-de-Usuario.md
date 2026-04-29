@@ -2,15 +2,15 @@ Código| Nombre |  PU | Prioridad|Responsable |
 |-------------------------|--------|-------|-|----|
 | [[HU01]] | Registrar Barbero |S | Baja | Julian Mogollon |
 | [[HU02]] | Listar Barberos Disponibles | M | Crítica | Cristopher Soto Viloria |
-| [[HU03]] | Catálogo de Servicios y Tiempos de Bloqueo | M | Alta | Cristopher Soto Viloria |
-| [[HU04]] | Configuración de Jornadas y Disponibilidad | L | Alta | Cristopher Soto Viloria |
+| [[HU03]] | Catálogo de Servicios y Tiempos de Bloqueo | M | Alta |  |
+| [[HU04]] | Configuración de Jornadas y Disponibilidad | L | Alta |  |
 | [[HU05]] | Registrar Servicio | M | Media |Milton Jovanni Rodriguez Silva  |
-| [[HU06]] | Validación de Conflictos y Doble Reserva | M | Alta | Cristopher Soto Viloria |
-| [[HU07]] | Dashboard Operativo (Vista Barbería) | L | Media | Cristopher Soto Viloria |
-| [[HU08]] | Gestión de Estados de Cita (Workflow) | S | Media | Cristopher Soto Viloria |
-| [[HU09]] | Módulo de Notificaciones (Push/Email) | M | Media | Cristopher Soto Viloria |
-| [[HU10]] | Punto de Venta (POS) y Cierre de Caja | L | Media | Cristopher Soto Viloria |
-| [[HU11]] | Cálculo Automatizado de Comisiones | M | Baja | Cristopher Soto Viloria |
+| [[HU06]] | Validación de Conflictos y Doble Reserva | M | Alta |  |
+| [[HU07]] | Dashboard Operativo (Vista Barbería) | L | Media |  |
+| [[HU08]] | Gestión de Estados de Cita (Workflow) | S | Media |  |
+| [[HU09]] | Módulo de Notificaciones (Push/Email) | M | Media |  |
+| [[HU10]] | Punto de Venta (POS) y Cierre de Caja | L | Media |  |
+| [[HU11]] | Cálculo Automatizado de Comisiones | M | Baja |  |
 | [[HU12]] | Perfil de Cliente e Historial (CRM) | S | Baja |  |
 | [[HU13]] | Inventario de Insumos y Productos | M | Baja |  |
 | [[HU14]] | Tablero de KPIs y Analítica de Negocio | L | Baja |  |
