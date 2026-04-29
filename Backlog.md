@@ -5,7 +5,7 @@
 | HU01 | Registrar barbero | S | X | | SOTO VILORIA, CRISTOPHER |
 | HU02 | Listar barberos | S | X | | ACOSTA RUIZ, GINA MARCELA |
 | HU03 | Desactivar | S | | | |
-| [[HU04]] | Solicitar Cita | L | X | |  | RODRIGUEZ SILVA, MILTON JOVANN |
+| [[HU04]] | Solicitar Cita | L | X | | RODRIGUEZ SILVA, MILTON JOVANN |
 | HU05 | Resgistrar servicio | M | X | | RODRIGUEZ SILVA, MILTON JOVANNI |
 | HU06 | registrar pago por servicio | M | X | | ACOSTA RUIZ, GINA MARCELA |
 | HU07 | Generar contabilidad X barbero Diario | L | | X | |
