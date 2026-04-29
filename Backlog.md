@@ -2,7 +2,7 @@
 
 | Código | HU | PHU* | Sprint1 | Sprint2 | Responsable |
 |--------|-----|------|---------|---------|-------------|
-| HU01 | Registrar barbero | S | X | | MOGOLLON SANCHEZ, JULIAN DAVID |
+| HU01 | Registrar barbero | S | X | | SOTO VILORIA, CRISTOPHER |
 | HU02 | Listar barberos | S | X | | SOTO VILORIA, CRISTOPHER |
 | HU03 | Desactivar | S | | | |
 | HU04 | Solicitar Cita | L | X | | FERNÁNDEZ RODRÍGUEZ, DIEGO ALEJANDRO |
